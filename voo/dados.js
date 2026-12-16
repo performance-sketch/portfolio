@@ -28,14 +28,3 @@ const P=[
  u:'Pensado para um terminal na recepção, respondido em cerca de 2 minutos, só com múltipla escolha, em três idiomas.',
  f:'HTML e JavaScript sem dependências. As respostas foram preparadas para cair em uma planilha Google, sempre em português. Falta ativar essa ligação.'}
 ];
-const O=[
-['Vertical Recovery Engine','Protótipo com dados fictícios','Recuperar vendas que ficaram pelo caminho.','Encontra carrinhos abandonados e reservas em espera, define um responsável e prioriza cada caso por pontuação.','Next.js, Prisma e PostgreSQL, com 84 testes automatizados.'],
-['Rota B2B no mapa','No ar, acesso restrito','Facilitar o planejamento de visitas comerciais.','O time monta uma rota com até 20 paradas e vê o trajeto no Google Maps dentro do sistema de vendas.','Maps Embed API, OpenStreetMap e OSRM para ordenar as paradas.'],
-['Alerta de carrinho abandonado','Pausado','Retomar o contato com quem quase reservou.','Um e-mail diário às 7h listava os abandonos da véspera, já sem quem tinha concluído a compra.','Rotina agendada no GitHub Actions, com dados do Rezdy e envio pelo Gmail.'],
-['AI Content Studio','Protótipo','Levar um post da ideia à aprovação em um só painel.','Cinco agentes cuidam de estratégia, texto, direção visual, publicação e respostas. Nada é publicado sem aprovação.','FastAPI, Claude API e interface em JavaScript.'],
-['Post do dia','Pronto para uso','Criar conteúdo diário sem repetir ideias.','Um comando entrega cenário, prompt de imagem, legenda, hashtags e horário sugerido.','Skill do Claude Code que consulta o histórico de posts.'],
-['Meta Orgânico','Painel criado','Acompanhar o conteúdo que não depende de anúncio.','Reúne as métricas de Instagram e Facebook e os indicadores de cada conteúdo.','Conector em Python com a Graph API e painel em HTML.'],
-['Apresentações de resultado','Entregues','Transformar números do ciclo em decisões.','Comparativos entre anos, canais de venda e chegadas internacionais, usados em análises comerciais.','Páginas HTML interativas, com textos editáveis na apresentação de ciclo.'],
-['Relatório de navegação','Entregue','Descobrir onde os visitantes travam no site.','Análise de 60 dias de comportamento, com capturas de tela.','Dados do Microsoft Clarity, em relatório HTML e PDF.'],
-['StreamKit','Projeto pessoal','Transmitir jogos sem perder desempenho.','Um notebook roda o jogo e o outro cuida da live na Kick, ligados pelo Wi-Fi.','Scripts em PowerShell que configuram o OBS e conectam os dois por SRT.']
-];
