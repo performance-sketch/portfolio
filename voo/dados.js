@@ -11,7 +11,7 @@ const P=[
  o:"Levar cada visitante ao conteúdo no próprio idioma e atrair turistas pela busca.",
  u:"18 artigos publicados em português, inglês e espanhol: 54 páginas no ar. Outros 27 por idioma estão prontos, em rascunho.",
  f:[["Plataforma", "Webflow CMS"], ["Correção 1", "Artigos feitos só em português não chegavam ao inglês e ao espanhol"], ["Correção 2", "/pt e /es listavam artigos em inglês, com links errados"], ["Correção 3", "A lista parava em 6 artigos; agora carrega mais"]]},
-{n:'Medição da landing page',s:'Vertical Rio. Em uso, no ar',c:'#26382c',i:['lp'],a:'Landing page com oferta e botão de reserva',l:'https://verticalrio-lp.netlify.app/',
+{n:'Tracker da Landing Page',s:'Vertical Rio. Em uso, no ar',c:'#26382c',i:['lp'],a:'Landing page com oferta e botão de reserva',l:'https://verticalrio-lp.netlify.app/',
  o:"Descobrir quais botões da página geram conversas e reservas.",
  u:"Cada clique em WhatsApp, disponibilidade ou Instagram vira um evento, com a posição do botão e o idioma da página.",
  f:[["Tag", "Google tag (gtag.js) → GA4"], ["Eventos", "Cliques em WhatsApp, disponibilidade e Instagram"], ["Anúncios", "Meta Pixel com os mesmos cliques"], ["Percurso", "Linker: a visita segue até as reservas"]]},
